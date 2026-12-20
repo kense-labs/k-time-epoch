@@ -17,5 +17,10 @@ fn main() {
     var back: i64 = 0;
     assert(time_epoch::convert_epoch(0, 4, -86400, hfs) == 0);
     assert(time_epoch::convert_epoch(4, 0, hfs, back) == 0 && back == -86400);
+
+    // 04: out-of-range timestamp diagnostic
+    let rc_rng = time_epoch::convert_epoch(0, 1, 2000000000000, out);
+    assert(rc_rng == 2 && time_epoch::epoch_diagnostic(rc_rng) == "timestamp out of safe conversion range");
+    assert(time_epoch::epoch_diagnostic(0) == "ok");
     print("E2E OK");
 }
