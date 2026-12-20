@@ -1,6 +1,6 @@
 # k-time-epoch
 
-K0057 · 多纪元换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0057 · 多纪元换算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 多纪元时间戳无损换算器，支持 Unix(1970)、NTP(1900)、GPS(1980)、Windows(1601) 与 HFS+(1904) 纪元间精确互转并检查边界。
 
@@ -11,7 +11,7 @@ K0057 · 多纪元换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import time_epoch;`：
 
 ```sh
-k add kense-labs/k-time-epoch --version "^0.1.0"
+k add kense-labs/k-time-epoch --version "^0.1.1"
 k lock
 k audit
 ```
