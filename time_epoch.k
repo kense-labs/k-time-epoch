@@ -1,6 +1,6 @@
 namespace time_epoch;
 import std;
-import .internal.core;
+import .internal.time_epoch_core;
 
 struct EpochStamp {
     epoch_kind: i64 = 0,
@@ -22,7 +22,7 @@ fn convert_epoch(src_epoch: i64, dst_epoch: i64, sec: i64, out_sec: i64&) -> i64
     if sec < -lim || sec > lim {
         return 2;
     }
-    let unix_sec = sec + core::epoch_unix_base(src_epoch);
-    out_sec = unix_sec - core::epoch_unix_base(dst_epoch);
+    let unix_sec = sec + time_epoch_core::epoch_unix_base(src_epoch);
+    out_sec = unix_sec - time_epoch_core::epoch_unix_base(dst_epoch);
     return 0;
 }

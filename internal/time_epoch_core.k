@@ -1,4 +1,4 @@
-namespace core;
+namespace time_epoch_core;
 import std;
 
 // Offset in seconds of each epoch's zero-point relative to Unix (1970-01-01 = 0)
