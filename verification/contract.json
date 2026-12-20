@@ -1,0 +1,8 @@
+{
+  "scope": "多纪元时间戳无损换算器，支持 Unix(1970)、NTP(1900)、GPS(1980)、Windows(1601) 与 HFS+(1904) 纪元间精确互转并检查边界。",
+  "domain": "源/目标纪元编号 0..5 与正/零/负时间戳的组合，核对无效纪元拒绝与往返互转零误差。",
+  "mutant": [
+    "if src_epoch < 0 || src_epoch > 4 || dst_epoch < 0 || dst_epoch > 4",
+    "if src_epoch < 0 || src_epoch > 5 || dst_epoch < 0 || dst_epoch > 4"
+  ]
+}
