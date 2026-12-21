@@ -7,13 +7,13 @@ struct EpochStamp {
     seconds:    i64 = 0,
 }
 
-fn epoch_diagnostic(rc: i64) -> const u8[:] {
+inline fn epoch_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unknown epoch identifier"; }
     return "timestamp out of safe conversion range";
 }
 
-fn convert_epoch(src_epoch: i64, dst_epoch: i64, sec: i64, out_sec: i64&) -> i64 {
+inline fn convert_epoch(src_epoch: i64, dst_epoch: i64, sec: i64, out_sec: i64&) -> i64 {
     out_sec = 0;
     if src_epoch < 0 || src_epoch > 4 || dst_epoch < 0 || dst_epoch > 4 {
         return 1;
